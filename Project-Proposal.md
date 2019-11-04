@@ -42,9 +42,9 @@ and your roles; (c) A commitment on how you will communicate weekly; and (d)
 An commitment on how you will give each other feedback on working together and
 how you will address communication challenges or work breakdowns.
 ##### Questions for Teaching Team
-Are we required to format our reference resources in a specific way? If so, APA, MLA, or regular links?
-Is it okay for the README to have most of the proposal information? Or should it formatted and informationally different?
-I had to make the GitHub project public in order to create a Wiki, is this an issue?
+* Are we required to format our reference resources in a specific way? If so, APA, MLA, or regular links?
+* Is it okay for the README to have most of the proposal information? Or should it formatted and informationally different?
+* I had to make the GitHub project public in order to create a Wiki, is this an issue?
 ##### References
 1. [Large Scale Impacts](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192870)
 2. [Sea Stars Distribution](https://onlinelibrary.wiley.com/doi/pdf/10.1111/ddi.12490)
