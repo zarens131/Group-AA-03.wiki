@@ -38,11 +38,11 @@ Autumn 2019
   [Sea Surface Temperatures](https://www.epa.gov/climate-indicators/climate-change-indicators-sea-surface-temperature) |
   [Sea Level](https://www.epa.gov/climate-indicators/climate-change-indicators-sea-level)
 ##### Information Visualizations:
-# ![Study Sites](images/study_sites.PNG)
+# ![Study Sites](https://github.com/zarens131/Group-AA-03/blob/master/images/study_sites.PNG)
 #### _Fig 1. Heat map annual to relative population size_ (Source: Tuvalabs.com)
-# ![Sea Water Temperatures](images/sea_water_temps.PNG)
+# ![Sea Water Temperatures](https://github.com/zarens131/Group-AA-03/blob/master/images/sea_water_temps.PNG)
 #### _Fig 2. Temperature map from 2005 - 2015 within the ocean_ (Source: Onlinelibrary.wiley.com)
-# ![Heat Map](images/heat_map.PNG)
+# ![Heat Map](https://github.com/zarens131/Group-AA-03/blob/master/images/heat_map.PNG)
 #### _Fig 3. Map of study sites along the Pacific coast of North America. Sites are indicated by dots and study regions by labeled boxes_ (Source: Journals.plos.org)
 # ![Ocean Heat Over Time](https://www.epa.gov/sites/production/files/styles/large/public/2016-07/ocean-heat-download1-2016.png)
 #### _Fig 4. Graph of ocean heat from 1955 - 2015_ (Source: epa.gov)
