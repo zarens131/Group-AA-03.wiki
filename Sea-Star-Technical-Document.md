@@ -21,6 +21,7 @@ We set up our shiny application by having our UI at the top and our server at th
 Our sea star population project is unique in the fact that its gathering data that is vaguely scattered. However, due to this same statement, it is very hard to answer more in-depth questions with facts and data. Working with groups needs different roles fulfilled for specifics tasks such as coding, writing, and even debugging. Working with the group has made us all value each other’s roles on a deeper level, leading us to trust one another while completing the project. Within data analysis, we can use the skills we have gained from this project to organize proposals on interesting questions not fully answered currently on the web.
 ###### Acknowledgements
 Our group acknowledges Saurav and Jeeyoung for their help on our shiny application issues.
+
 ###### REFERENCES
 * [Ochre Sea Star Population](https://tuvalabs.com/datasets/ochre_sea_star_populations/activities) |
 * [Sea Stars Distribution](https://onlinelibrary.wiley.com/doi/pdf/10.1111/ddi.12490) |
@@ -28,14 +29,16 @@ Our group acknowledges Saurav and Jeeyoung for their help on our shiny applicati
 * [Sea Surface Temperatures](https://www.epa.gov/climate-indicators/climate-change-indicators-sea-surface-temperature) |
 * [Sea Level](https://www.epa.gov/climate-indicators/climate-change-indicators-sea-level)
 * [Large Scale Impacts](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0192870)
+
 ####### **Data set 1:**
 The Ochre Sea Star Population data set was created by a Tuva Staff member named Ms.Schauffler. However, the actual project was created by students who participated in a program for the California LIMPETS network. The data set was created for a better understanding of long-term effects on ocean ecosystem life from human interaction. The observation viewed was the recorded data from schools that patrolled the California coast following trends of pop size and location. The data set is a medium amount of collected information that reaches up to four hundred rows with four columns. The following envisioning cards: Stakeholders, Generational Ripple, and Stages of Life we found were the most relevant to this data set. For stakeholders, cultural and utility values within human society are impacting the sea star ecosystem due to global warming. Generational Ripple is observed in both humans and the sea star population making survival and utility decisions that affect one another’s population over time. Finally, Stages of Life, is a relevant card due to its explanation of generational differences over decades of time. The decades of time observed and recorded in this dataset are a clear application of the concept. For variables please refer to Appendix 1 (a) in the “variable name” column.
+
 ####### **Data set 2:**
 The Sea Level dataset was created by a staff member at the EPA. The dataset was a subset created for a long term understanding of climate change indicators in ocean temperature. The observation viewed the consistent rise in sea level temperatures from 1880 to 2015. The data set is moderately large with five hundred rows and four columns. The following envisioning cards: Generational Ripple, Key Values at Stake, and Value tensions we felt as a group applied the most relevantly to this dataset. Generational Ripple observed the human effect on sea temperature over the course of two hundred years. This proved that a long-term effect over a myriad of time can and will have consequences even if ignored. Key Values at Stake explain the understanding of utility and our daily lives vs the world around us and what is sacrificed in the process. When ignoring the issue of polluting an ecosystem on a large scale for so long, consequences will affect the utility options we choose. Finally, Value Tensions is a card that accurately describes the issues at stake when considering climate change. Societies' values on our utility systems are so essential that we choose to ignore or even deny the issues that are occurring because of such. For variables please refer to Appendix 1 (b) in the “variable name” column.
 ###### Appendix 1
-![Ochre Sea Star Population Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data1.PNG)
+# ![Ochre Sea Star Population Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data1.PNG)
 *figure a*
-![Sea Level Distribution Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data2.PNG)
+# ![Sea Level Distribution Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data2.PNG)
 *figure b*
 ###### Appendix 2
 *(Due to our like-minded interactions while discussing the following data sets, we have opted for a larger summary of our reflection.)*
