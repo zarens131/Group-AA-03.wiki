@@ -1,6 +1,6 @@
 # Starfish Population
 ## Project Sea Star
-###### Arya (aryagoel@uw.edu), Zachary (zarens@uw.edu), Nicholas (nrwick01@uw.edu)
+###### Arya (aryag02@uw.edu), Zachary (zarens@uw.edu), Nicholas (nrwick01@uw.edu)
 ###### Info-201 Technical Foundations of Informatics 
 ###### The Information School University of Washington 
 ###### Autumn 2019
