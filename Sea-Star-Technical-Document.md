@@ -36,9 +36,9 @@ The Ochre Sea Star Population data set was created by a Tuva Staff member named 
 ####### **Data set 2:**
 The Sea Level dataset was created by a staff member at the EPA. The dataset was a subset created for a long term understanding of climate change indicators in ocean temperature. The observation viewed the consistent rise in sea level temperatures from 1880 to 2015. The data set is moderately large with five hundred rows and four columns. The following envisioning cards: Generational Ripple, Key Values at Stake, and Value tensions we felt as a group applied the most relevantly to this dataset. Generational Ripple observed the human effect on sea temperature over the course of two hundred years. This proved that a long-term effect over a myriad of time can and will have consequences even if ignored. Key Values at Stake explain the understanding of utility and our daily lives vs the world around us and what is sacrificed in the process. When ignoring the issue of polluting an ecosystem on a large scale for so long, consequences will affect the utility options we choose. Finally, Value Tensions is a card that accurately describes the issues at stake when considering climate change. Societies' values on our utility systems are so essential that we choose to ignore or even deny the issues that are occurring because of such. For variables please refer to Appendix 1 (b) in the “variable name” column.
 ###### Appendix 1
-# ![Ochre Sea Star Population Data Set](https://github.com/zarens131/Group-AA-03/images/data1.PNG)
+# ![Ochre Sea Star Population Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data1.png)
 *figure a*
-# ![Sea Level Distribution Data Set](https://github.com/zarens131/Group-AA-03/images/data2.PNG)
+# ![Sea Level Distribution Data Set](https://github.com/zarens131/Group-AA-03/blob/master/images/data2.png)
 *figure b*
 ###### Appendix 2
 *(Due to our like-minded interactions while discussing the following data sets, we have opted for a larger summary of our reflection.)*
