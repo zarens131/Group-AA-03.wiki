@@ -26,7 +26,7 @@ Autumn 2019
 #####Link to Tech Document
 * [Technical Document](https://github.com/zarens131/Group-AA-03/wiki/Sea-Star-Technical-Document)
 ##### Research Question(s):
-  * Are the rising water temperatures along the Western Coast of the United States having an impact on the Sea Star population?
+  * Are the sea star population of the west coast currently being affected by a change in their ecosystem?
   * Comparing the global warming temperatures to the general ecosystem where sea stars reside, is there a noticeable trend?
   * What correlation is found between the sea level and heat maps from the following datasets?
 ##### Possible Data Set(s):
