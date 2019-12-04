@@ -9,11 +9,8 @@ Seastar populations have been unexplainably dwindling over time, what other well
 The problem of a dwindling sea star population matters due to its hardiness as a species. If a population such as the sea star is declining, there could be other populations within the ocean ecosystem being affected unknowingly as well.
 ###### Research Questions
 * Are the rising water temperatures along the Western Coast of the United States having an impact on the Sea Star population?
-* With recent numbers in Sea Star population dwindling, how will the shallow ecosystems be affected and how much will that change the ocean?
-* How does the population of the other animals in the ecosystem appear to affect the sea star population?
 * Comparing the global warming temperatures to the general ecosystem where sea stars reside, is there a noticeable trend?
 * What correlation is found between the sea level and heat maps from the following datasets?
-* When comparing sea level and the ocean's ecosystem populations, is there a noticeable trend?
 ###### Visualization Approach 
 Our approach to our visualization of each research question falls into two categories. A map style, being a map on the right, with our nav bar on the left, and our description on the bottom right. We believe that having a map on the right rather than covering the entire middle will present users with easily accessible information. The map style is applied to questions one and two. The graph and bar chart style presents the graphic in the top middle of the page, with a navbar on the left and a description on the right. We believe that having a more static visual, such as a graph or bar chart, should be the focus for users as they read through the presented information. Questions three, four, five, and six use the graph and bar chart style format.
 ###### Shiny Approach
